@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Label Designer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Label Designer Tool</h2>
+
+<div class="controls">
+  <input id="text" placeholder="Enter text">
+  <input id="barcode" placeholder="Barcode value">
+  <button onclick="renderLabel()">Preview</button>
+  <button onclick="printLabel()">Print</button>
+</div>
+
+<div id="label"></div>
+
+<script src="app.js"></script>
+<script src="print.js"></script>
+</body>
+</html>
